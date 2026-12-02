@@ -1,5 +1,10 @@
 {
   "regions": ["iad1"],
+  "functions": {
+    "api/proxy.js": {
+      "maxDuration": 60
+    }
+  },
   "rewrites": [
     {
       "source": "/(.*)",
